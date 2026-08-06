@@ -20,13 +20,12 @@ class Game{
             return dis(engine);
         }
     public:
-        Game(){};
         Game(int lang)
             :lang(lang),
             seed_gen(),
             engine(seed_gen()),
             selected_lang(static_cast<LANGUAGE>(lang)){}
-        virtual ~Game(){}
+        virtual ~Game() = default;
 };
 
 #endif //_GAME_H

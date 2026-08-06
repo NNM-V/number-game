@@ -9,9 +9,7 @@
 class NumGuessing : public Game{
         Utility utility;
     public:
-        NumGuessing();
         NumGuessing(int lang):Game(lang){};
-        ~NumGuessing(){};
 
         std::string play_number_game();
         int get_random_num();

@@ -10,9 +10,7 @@
 class RockPaperScissors : public Game{
         Utility utility;
     public:
-        RockPaperScissors(){};
         RockPaperScissors(int lang):Game(lang){};
-        ~RockPaperScissors(){};
 
         std::map<int, std::string> get_handmap() const;
         std::string play_rps(); 
