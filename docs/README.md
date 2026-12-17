@@ -12,7 +12,8 @@ Game application that runs in a terminal using C++.
 - About the Project
 - Environment
 - Directory
-- How to Build
+- Installation (Linux/Mac)
+- Installation (Windows)
 - How to Use
 
 ## About the Project
@@ -28,36 +29,57 @@ The application supports English and Japanese.
 
 ## Directory
 ```text
-── Dictionary.cpp
-├── Dictionary.h
-├── Game.h
-├── main
+.
+├── cmake
+│   └── Makefile
+├── docs
+│   └── README.md
+├── include
+│   ├── Dictionary.h
+│   ├── Game.h
+│   ├── NumGuessing.h
+│   ├── RockPaperScissors.h
+│   └── Utility.h
 ├── main.cpp
-├── makefile
-├── NumGuessing.cpp
-├── NumGuessing.h
-├── README.md
-├── RockPaperScissors.cpp
-├── RockPaperScissors.h
-├── tempCodeRunnerFile.cpp
-├── tempCodeRunnerFile.h
-├── Utility.cpp
-├── Utility.h
+├── src
+│   ├── Dictionary.cpp
+│   ├── NumGuessing.cpp
+│   ├── RockPaperScissors.cpp
+│   └── Utility.cpp
 ```
 
-## How to Build (Linux/Mac)
+## Installation (Linux/Mac)
 1.Clone the repository to your local enviroment.
-
+```bash
+git clone https://github.com/NNM-V/number-game.git
+```
 2.Move to directory that contains the app on terminal.
 
-3.Build program on your terminal with command below:
+3.Move to the docs folder and build the program on your terminal with command below:
 ```bash
-    make
+make all
 ```
 
 4.Run program with command below:
 ```bash
-    ./main
+./main
+```
+
+## Installation (Windows)
+1.Clone the repository to your local enviroment.
+```bash
+git clone https://github.com/NNM-V/number-game.git
+```
+2.Move to directory that contains the app on terminal.
+
+3.Move to the docs folder and build the program on your terminal with command below:
+```bash
+make all
+```
+
+4.Run program with command below:
+```bash
+./main.exe
 ```
 
 ## How to Use
