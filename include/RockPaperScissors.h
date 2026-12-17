@@ -1,17 +1,16 @@
 #ifndef _ROCK_PAPER_SCISSORS_H
 #define _ROCK_PAPER_SCISSORS_H
 
-#include <iostream>
-#include <map>
 #include "Game.h"
 #include "Dictionary.h"
 #include "Utility.h"
+#include <iostream>
+#include <map>
 
 class RockPaperScissors : public Game{
         Utility utility;
     public:
-        RockPaperScissors(int lang):Game(lang){};
-
+        RockPaperScissors(int lang):Game(lang){}
         std::map<int, std::string> get_handmap() const;
         std::string play_rps(); 
         int get_player_hand();

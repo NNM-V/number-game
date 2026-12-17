@@ -1,10 +1,11 @@
 #ifndef _GAME_H
 #define _GAME_H
 
+#include "Dictionary.h"
 #include <iostream>
 #include <array>
 #include <random>
-#include "Dictionary.h"
+
 
 class Game{
     private:

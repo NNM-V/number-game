@@ -1,5 +1,6 @@
 #ifndef _DICTIONARY_H
 #define _DICTIONARY_H
+
 #include <iostream>
 #include <initializer_list>
 #include <vector>

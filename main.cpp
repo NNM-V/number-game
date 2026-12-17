@@ -1,8 +1,9 @@
-#include <iostream>
 #include "include/Dictionary.h"
 #include "include/RockPaperScissors.h"
 #include "include/NumGuessing.h"
 #include "include/Utility.h"
+#include <iostream>
+
 using namespace std;
 using RPS = RockPaperScissors;
 

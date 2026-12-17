@@ -1,4 +1,5 @@
 #include "../include/Utility.h"
+
 using namespace std;
 
 string Utility::check_valid(const vector<string>& valid_string){ 
