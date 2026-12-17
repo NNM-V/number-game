@@ -1,4 +1,5 @@
-#include "NumGuessing.h"
+#include "../include/NumGuessing.h"
+
 using namespace std;
 
 string NumGuessing::play_number_game(){

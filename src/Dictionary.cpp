@@ -1,4 +1,4 @@
-#include "Dictionary.h"
+#include "../include/Dictionary.h"
 
 using namespace std;
 
